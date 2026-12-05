@@ -1,5 +1,5 @@
-// TechWorld Official WhatsApp Number
-const WHATSAPP_NUMBER = "923015704306";
+// TechWorld Official WhatsApp Number (UK Format: 44 + 10-digit number without leading 0)
+const WHATSAPP_NUMBER = "447510179608";
 
 // Handle all WhatsApp buttons across the website
 document.querySelectorAll(".wa-btn").forEach((button) => {
