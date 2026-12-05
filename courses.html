@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partner Courses — TechWorld Academy</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .search-wrap { max-width: 500px; margin: 20px auto 0; }
+    .search-input { width: 100%; padding: 12px 18px; border-radius: 10px; border: 1px solid var(--border); font-size: 1rem; }
+    .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 32px; }
+    .filter-btn { padding: 8px 18px; border-radius: 20px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-weight: 600; color: var(--muted); }
+    .filter-btn.active, .filter-btn:hover { background: #059669; color: #fff; border-color: #059669; }
+    .course-tag { font-size: 0.78rem; font-weight: 700; color: #059669; background: #ecfdf5; padding: 4px 10px; border-radius: 6px; display: inline-block; margin-bottom: 10px; }
+    .course-meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 14px; }
+    .btn-alison { background: #059669; color: #fff; }
+    .btn-alison:hover { background: #047857; }
+    .disclosure { text-align: center; font-size: 0.82rem; color: var(--muted); margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Tech<span>World</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="courses.html" style="color: #059669;">Free Courses</a>
+        <a href="index.html#marketplace">Marketplace</a>
+        <a href="index.html#tracks">Tracks</a>
+        <button class="btn btn-primary wa-btn" data-msg="Hi TechWorld! I need help choosing a free course.">Get Guidance</button>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <!-- Header & Search -->
+  <section class="section bg-alt" style="padding: 50px 0;">
+    <div class="container section-header" style="margin-bottom: 0;">
+      <span class="badge" style="background:#ecfdf5; color:#059669;">Alison Partner Skill Hub</span>
+      <h1>Free Certified Online Courses</h1>
+      <p>Study 100% free via our official Alison learning partner links. Complete modules and earn CPD-accredited certificates.</p>
+      <div class="search-wrap">
+        <input type="text" id="courseSearch" class="search-input" placeholder="Search courses (e.g., AI, Marketing, Excel, English)..." />
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-cat="all">All Categories</button>
+        <button class="filter-btn" data-cat="AI & Tech">AI & Tech</button>
+        <button class="filter-btn" data-cat="Marketing">Marketing & Social</button>
+        <button class="filter-btn" data-cat="Business">Business & Freelancing</button>
+        <button class="filter-btn" data-cat="Design">Design & Video</button>
+      </div>
+
+      <!-- Cards render automatically from the list in the script below -->
+      <div class="cards-grid" id="courseGrid"></div>
+
+      <p class="disclosure">
+        Disclosure: TechWorld partners with Alison. All courses listed are 100% free to study; optional certificates purchased on Alison help support our platform at no extra cost to you.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container copyright">© 2026 TechWorld Academy. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // ============================================================
+    // ADD YOUR ALISON PARTNER LINKS HERE (Just copy & paste a block)
+    // ============================================================
+    const ALISON_COURSES = [
+      {
+        title: "Diploma in Digital Marketing",
+        category: "Marketing",
+        level: "Diploma · 6–10 Hours · CPD Accredited",
+        desc: "Master SEO, Google Ads, social media marketing, and email campaigns.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "ChatGPT & Generative AI Essentials",
+        category: "AI & Tech",
+        level: "Certificate · 2–3 Hours · Beginner",
+        desc: "Learn prompt engineering, AI content creation, and productivity workflows.",
+        partnerUrl: "<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partner Courses — TechWorld Academy</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .search-wrap { max-width: 500px; margin: 20px auto 0; }
+    .search-input { width: 100%; padding: 12px 18px; border-radius: 10px; border: 1px solid var(--border); font-size: 1rem; }
+    .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 32px; }
+    .filter-btn { padding: 8px 18px; border-radius: 20px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-weight: 600; color: var(--muted); }
+    .filter-btn.active, .filter-btn:hover { background: #059669; color: #fff; border-color: #059669; }
+    .course-tag { font-size: 0.78rem; font-weight: 700; color: #059669; background: #ecfdf5; padding: 4px 10px; border-radius: 6px; display: inline-block; margin-bottom: 10px; }
+    .course-meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 14px; }
+    .btn-alison { background: #059669; color: #fff; }
+    .btn-alison:hover { background: #047857; }
+    .disclosure { text-align: center; font-size: 0.82rem; color: var(--muted); margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Tech<span>World</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="courses.html" style="color: #059669;">Free Courses</a>
+        <a href="index.html#marketplace">Marketplace</a>
+        <a href="index.html#tracks">Tracks</a>
+        <button class="btn btn-primary wa-btn" data-msg="Hi TechWorld! I need help choosing a free course.">Get Guidance</button>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <!-- Header & Search -->
+  <section class="section bg-alt" style="padding: 50px 0;">
+    <div class="container section-header" style="margin-bottom: 0;">
+      <span class="badge" style="background:#ecfdf5; color:#059669;">Alison Partner Skill Hub</span>
+      <h1>Free Certified Online Courses</h1>
+      <p>Study 100% free via our official Alison learning partner links. Complete modules and earn CPD-accredited certificates.</p>
+      <div class="search-wrap">
+        <input type="text" id="courseSearch" class="search-input" placeholder="Search courses (e.g., AI, Marketing, Excel, English)..." />
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-cat="all">All Categories</button>
+        <button class="filter-btn" data-cat="AI & Tech">AI & Tech</button>
+        <button class="filter-btn" data-cat="Marketing">Marketing & Social</button>
+        <button class="filter-btn" data-cat="Business">Business & Freelancing</button>
+        <button class="filter-btn" data-cat="Design">Design & Video</button>
+      </div>
+
+      <!-- Cards render automatically from the list in the script below -->
+      <div class="cards-grid" id="courseGrid"></div>
+
+      <p class="disclosure">
+        Disclosure: TechWorld partners with Alison. All courses listed are 100% free to study; optional certificates purchased on Alison help support our platform at no extra cost to you.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container copyright">© 2026 TechWorld Academy. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // ============================================================
+    // ADD YOUR ALISON PARTNER LINKS HERE (Just copy & paste a block)
+    // ============================================================
+    const ALISON_COURSES = [
+      {
+        title: "Diploma in Digital Marketing",
+        category: "Marketing",
+        level: "Diploma · 6–10 Hours · CPD Accredited",
+        desc: "Master SEO, Google Ads, social media marketing, and email campaigns.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "ChatGPT & Generative AI Essentials",
+        category: "AI & Tech",
+        level: "Certificate · 2–3 Hours · Beginner",
+        desc: "Learn prompt engineering, AI content creation, and productivity workflows.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "Social Media Marketing & Management",
+        category: "Marketing",
+        level: "Certificate · 3–4 Hours · Practical",
+        desc: "Build brand audiences and run paid campaigns across Facebook, Instagram, and TikTok.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "Graphic Design Principles & Canva",
+        category: "Design",
+        level: "Certificate · 2–3 Hours · Hands-on",
+        desc: "Create thumbnails, social media posts, and brand visuals from scratch.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "E-Commerce & Online Business Setup",
+        category: "Business",
+        level: "Diploma · 5–8 Hours · CPD Accredited",
+        desc: "Start and scale an online store, manage inventory, and convert customers.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "Freelancing & Remote Work Skills",
+        category: "Business",
+        level: "Certificate · 2–4 Hours · Career Track",
+        desc: "Client communication, time management, and pricing for international freelance clients.",
+        partnerUrl: "https://alison.com"
+      }
+    ];
+
+    // Render course cards
+    const grid = document.getElementById("courseGrid");
+    let activeCategory = "all";
+
+    function renderCourses() {
+      const query = document.getElementById("courseSearch").value.toLowerCase();
+      grid.innerHTML = "";
+
+      ALISON_COURSES.filter(c => {
+        const matchesCat = activeCategory === "all" || c.category === activeCategory;
+        const matchesText = c.title.toLowerCase().includes(query) || c.desc.toLowerCase().includes(query);
+        return matchesCat && matchesText;
+      }).forEach(course => {
+        grid.innerHTML += `
+          <div class="card">
+            <span class="course-tag">Alison Partner · ${course.category}</span>
+            <h3>${course.title}</h3>
+            <div class="course-meta">${course.level}</div>
+            <p>${course.desc}</p>
+            <a href="${course.partnerUrl}" target="_blank" rel="noopener" class="btn btn-alison">Start Free Course ↗</a>
+          </div>
+        `;
+      });
+    }
+
+    // Category filter click
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.cat;
+        renderCourses();
+      });
+    });
+
+    // Live search typing
+    document.getElementById("courseSearch").addEventListener("input", renderCourses);
+
+    // Initial load
+    renderCourses();
+  </script>
+</body>
+</html>
+"
+      },
+      {
+        title: "Social Media Marketing & Management",
+        category: "Marketing",
+        level: "Certificate · 3–4 Hours · Practical",
+        desc: "Build brand audiences and run paid campaigns across Facebook, Instagram, and TikTok.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "Graphic Design Principles & Canva",
+        category: "Design",
+        level: "Certificate · 2–3 Hours · Hands-on",
+        desc: "Create thumbnails, social media posts, and brand visuals from scratch.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "E-Commerce & Online Business Setup",
+        category: "Business",
+        level: "Diploma · 5–8 Hours · CPD Accredited",
+        desc: "Start and scale an online store, manage inventory, and convert customers.",
+        partnerUrl: "https://alison.com"
+      },
+      {
+        title: "Freelancing & Remote Work Skills",
+        category: "Business",
+        level: "Certificate · 2–4 Hours · Career Track",
+        desc: "Client communication, time management, and pricing for international freelance clients.",
+        partnerUrl: "https://alison.com"
+      }
+    ];
+
+    // Render course cards
+    const grid = document.getElementById("courseGrid");
+    let activeCategory = "all";
+
+    function renderCourses() {
+      const query = document.getElementById("courseSearch").value.toLowerCase();
+      grid.innerHTML = "";
+
+      ALISON_COURSES.filter(c => {
+        const matchesCat = activeCategory === "all" || c.category === activeCategory;
+        const matchesText = c.title.toLowerCase().includes(query) || c.desc.toLowerCase().includes(query);
+        return matchesCat && matchesText;
+      }).forEach(course => {
+        grid.innerHTML += `
+          <div class="card">
+            <span class="course-tag">Alison Partner · ${course.category}</span>
+            <h3>${course.title}</h3>
+            <div class="course-meta">${course.level}</div>
+            <p>${course.desc}</p>
+            <a href="${course.partnerUrl}" target="_blank" rel="noopener" class="btn btn-alison">Start Free Course ↗</a>
+          </div>
+        `;
+      });
+    }
+
+    // Category filter click
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.cat;
+        renderCourses();
+      });
+    });
+
+    // Live search typing
+    document.getElementById("courseSearch").addEventListener("input", renderCourses);
+
+    // Initial load
+    renderCourses();
+  </script>
+</body>
+</html>
