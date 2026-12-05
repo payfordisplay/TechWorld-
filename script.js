@@ -1,11 +1,11 @@
-// Replace with your WhatsApp number (Country code + number, no + or spaces)
+// TechWorld Official WhatsApp Number
 const WHATSAPP_NUMBER = "923015704306";
 
-// Handle all WhatsApp buttons
+// Handle all WhatsApp buttons across the website
 document.querySelectorAll(".wa-btn").forEach((button) => {
   button.addEventListener("click", (e) => {
     e.preventDefault();
-    const message = button.getAttribute("data-msg") || "Hi! I visited your website.";
+    const message = button.getAttribute("data-msg") || "Hi TechWorld! I visited your website.";
     const url = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");
   });
@@ -14,6 +14,8 @@ document.querySelectorAll(".wa-btn").forEach((button) => {
 // Mobile menu toggle
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
-menuToggle.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
-});
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+}
